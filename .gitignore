@@ -1,0 +1,37 @@
+# =========================
+# PyCharm / IDE files
+# =========================
+.idea/
+*.iml
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.env
+.env.*
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Large ML model files (OPTIONAL)
+# Uncomment if you DON'T want to upload model
+# =========================
+# yolov5s.pt
